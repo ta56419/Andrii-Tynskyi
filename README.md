@@ -1,56 +1,22 @@
-# Andrii Tynskyi
+# Hi, I’m Andrii
 
-Junior AI & Software Engineer | Computer Science student at ZUT, Szczecin
+I study Computer Science at ZUT in Szczecin. I mostly work with Python and Java, and lately I’ve been building web apps with React, TypeScript, and NestJS. I like getting a first version running and then seeing where it breaks on less obvious inputs.
 
-I study Computer Science at ZUT in Szczecin and work on projects in Python and Java. Recently I've been learning more about machine learning, document search and LLM applications. I also build backend APIs.
-
-I'm open to work and collaboration on software projects.
+I’m looking for a junior software role or an internship. Backend, full-stack development, and applied AI are the areas I’d most like to work in.
 
 ## Projects
 
-### [AI Docs Agent](https://github.com/ta56419/ai-docs-agent)
-A document assistant that finds relevant passages and answers with source citations. Built with Python, SQLite FTS5/BM25 and an LLM.
+- **[Content QA Desk](https://github.com/ta56419/content-qa-desk)** checks article HTML before publishing. I built a React editor, a NestJS REST API, and a SQLite history so you can reopen earlier reports. It covers five checks and has 22 automated tests.
+- **[Piano Review](https://github.com/ta56419/piano-review)** compares a piano recording with a reference MIDI file. It shows possible note and timing issues by measure so you can listen to the relevant part again.
+- **[Multikino REST API](https://github.com/ta56419/multikino-rest-api)** is a cinema booking API built with Java and Spring Boot. It covers screenings, users, and reservations, including what happens when two people try to reserve the same seat.
+- **[AI Docs Agent](https://github.com/ta56419/ai-docs-agent)** searches local Markdown documents and answers with citations. I used SQLite FTS5 for search and added a 19-question retrieval check.
+- **[Customer Churn ML Platform](https://github.com/ta56419/customer-churn-ml-platform)** takes synthetic customer data through validation, preprocessing, model evaluation, and a FastAPI endpoint. I built it to practise the full scikit-learn workflow.
+- **[LLM Eval & Security Lab](https://github.com/ta56419/llm-eval-security-lab)** runs checks on saved model answers, including citations, expected refusals, and prompt injection cases. It writes a JSON report for review.
 
-Includes offline tests and a retrieval evaluation with 19 questions on the sample documents.
+## A bit more about me
 
-### [Customer Churn ML Platform](https://github.com/ta56419/customer-churn-ml-platform)
-A small end-to-end machine learning project: data validation, preprocessing, model training and a FastAPI prediction endpoint. Built with Python, pandas and scikit-learn.
+I did a developer support internship at **SoftService Technologies** from September to December 2025, working on programming tasks and technical documentation. At ZUT, my focus is Information Systems Engineering.
 
-Uses synthetic data to practise the training and prediction workflow.
+My usual tools are Python, Java, TypeScript, SQL, Git, and Docker. I speak Ukrainian (native), English (B2), and Polish (B1/B2).
 
-### [LLM Eval Security Lab](https://github.com/ta56419/llm-eval-security-lab)
-A small Python tool that checks saved model answers for source citations, expected refusals and prompt-injection cases. It exports a JSON report and can run in CI. The checks are simple rules, so answers still need review.
-
-### [Multikino REST API](https://github.com/ta56419/multikino-rest-api)
-A cinema booking API built with Java 17 and Spring Boot. It includes more than 20 endpoints, seat availability checks and tests with JUnit and Mockito.
-
-## Technologies
-
-- **AI/ML:** Python, pandas, scikit-learn, RAG, SQLite FTS5/BM25, LLM tool calling
-- **Backend:** Java, Spring Boot, FastAPI, PHP, REST APIs
-- **Data:** SQL, SQLite, MySQL, H2
-- **Tools:** Git, Docker, GitHub Actions, Postman, JUnit, Mockito
-- **Other:** Android, Firebase, C++, Arduino
-
-## Experience
-
-**SOFTSERVICE TECHNOLOGIES LTD — Developer Support Intern**  
-September–December 2025
-
-Worked with the development team on programming tasks and technical documentation, and supported the team’s ongoing work.
-
-## Education
-
-**B.Eng. Computer Science — Information Systems Engineering**  
-West Pomeranian University of Technology in Szczecin (ZUT), 2023–present
-
-## Languages
-
-Ukrainian (native) · English (B2) · Polish (B1/B2)
-
-## Links
-
-- [Portfolio](https://tynskyi.pl)
-- [LinkedIn](https://www.linkedin.com/in/andrii-tynskyi/)
-- [Email](mailto:andrii@tynskyi.pl)
-- [GitHub](https://github.com/ta56419)
+[Portfolio](https://tynskyi.pl) · [LinkedIn](https://www.linkedin.com/in/andrii-tynskyi/) · [Email](mailto:andrii@tynskyi.pl)
