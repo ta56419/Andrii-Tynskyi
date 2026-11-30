@@ -13,9 +13,19 @@ I’m looking for a junior software role or an internship. Backend, full-stack d
 - **[Customer Churn ML Platform](https://github.com/ta56419/customer-churn-ml-platform)** takes synthetic customer data through validation, preprocessing, model evaluation, and a FastAPI endpoint. I built it to practise the full scikit-learn workflow.
 - **[LLM Eval & Security Lab](https://github.com/ta56419/llm-eval-security-lab)** runs checks on saved model answers, including citations, expected refusals, and prompt injection cases. It writes a JSON report for review.
 
+## Experience
+
+**Junior Data Analyst (Cybersecurity) | Finvero** (03.09.2026–29.11.2026)
+
+Standardized records from multiple sources and automated recurring checks for duplicates and inconsistencies, reducing the amount of manual review. Reviewed security events and traced flagged discrepancies to their original sources to verify what happened.
+
+**Developer Support Intern | SoftService Technologies LTD** (16.09.2025–15.12.2025)
+
+Worked with the development team on programming tasks, implementing small fixes and improvements to existing features. Wrote and updated technical documentation so the team could understand how features worked and verify changes.
+
 ## A bit more about me
 
-I did a developer support internship at **SoftService Technologies** from September to December 2025, working on programming tasks and technical documentation. At ZUT, my focus is Information Systems Engineering.
+At ZUT, my focus is Information Systems Engineering.
 
 My usual tools are Python, Java, TypeScript, SQL, Git, and Docker. I speak Ukrainian (native), English (B2), and Polish (B1/B2).
 
